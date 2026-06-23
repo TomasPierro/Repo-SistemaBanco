@@ -1,17 +1,17 @@
 {
   "format": 1,
   "restore": {
-    "C:\\Users\\tomas\\source\\repos\\ClasesBanco\\ClasesBanco\\ClasesBanco.csproj": {}
+    "C:\\Users\\tomas\\OneDrive\\Documentos\\GitHub\\Repo-SistemaBanco\\ClasesBanco\\ClasesBanco.csproj": {}
   },
   "projects": {
-    "C:\\Users\\tomas\\source\\repos\\ClasesBanco\\ClasesBanco\\ClasesBanco.csproj": {
+    "C:\\Users\\tomas\\OneDrive\\Documentos\\GitHub\\Repo-SistemaBanco\\ClasesBanco\\ClasesBanco.csproj": {
       "version": "1.0.0",
       "restore": {
-        "projectUniqueName": "C:\\Users\\tomas\\source\\repos\\ClasesBanco\\ClasesBanco\\ClasesBanco.csproj",
+        "projectUniqueName": "C:\\Users\\tomas\\OneDrive\\Documentos\\GitHub\\Repo-SistemaBanco\\ClasesBanco\\ClasesBanco.csproj",
         "projectName": "ClasesBanco",
-        "projectPath": "C:\\Users\\tomas\\source\\repos\\ClasesBanco\\ClasesBanco\\ClasesBanco.csproj",
+        "projectPath": "C:\\Users\\tomas\\OneDrive\\Documentos\\GitHub\\Repo-SistemaBanco\\ClasesBanco\\ClasesBanco.csproj",
         "packagesPath": "C:\\Users\\tomas\\.nuget\\packages\\",
-        "outputPath": "C:\\Users\\tomas\\source\\repos\\ClasesBanco\\ClasesBanco\\obj\\",
+        "outputPath": "C:\\Users\\tomas\\OneDrive\\Documentos\\GitHub\\Repo-SistemaBanco\\ClasesBanco\\obj\\",
         "projectStyle": "PackageReference",
         "fallbackFolders": [
           "C:\\Program Files (x86)\\Microsoft Visual Studio\\Shared\\NuGetPackages"

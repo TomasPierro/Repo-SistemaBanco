@@ -1,9 +1,11 @@
 ﻿
 Microsoft Visual Studio Solution File, Format Version 12.00
 # Visual Studio Version 17
-VisualStudioVersion = 17.14.37111.16 d17.14
+VisualStudioVersion = 17.14.37111.16
 MinimumVisualStudioVersion = 10.0.40219.1
 Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "ClasesBanco", "ClasesBanco\ClasesBanco.csproj", "{0F5105D7-030C-4089-9E97-670AAA603317}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "MenuBanco", "MenuBanco\MenuBanco.csproj", "{F58091F2-C5CC-4C5C-B17B-5871CE9C2620}"
 EndProject
 Global
 	GlobalSection(SolutionConfigurationPlatforms) = preSolution
@@ -15,6 +17,10 @@ Global
 		{0F5105D7-030C-4089-9E97-670AAA603317}.Debug|Any CPU.Build.0 = Debug|Any CPU
 		{0F5105D7-030C-4089-9E97-670AAA603317}.Release|Any CPU.ActiveCfg = Release|Any CPU
 		{0F5105D7-030C-4089-9E97-670AAA603317}.Release|Any CPU.Build.0 = Release|Any CPU
+		{F58091F2-C5CC-4C5C-B17B-5871CE9C2620}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{F58091F2-C5CC-4C5C-B17B-5871CE9C2620}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{F58091F2-C5CC-4C5C-B17B-5871CE9C2620}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{F58091F2-C5CC-4C5C-B17B-5871CE9C2620}.Release|Any CPU.Build.0 = Release|Any CPU
 	EndGlobalSection
 	GlobalSection(SolutionProperties) = preSolution
 		HideSolutionNode = FALSE
