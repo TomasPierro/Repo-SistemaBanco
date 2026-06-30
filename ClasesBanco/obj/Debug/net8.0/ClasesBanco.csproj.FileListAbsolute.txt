@@ -1,0 +1,12 @@
+C:\Users\tomas\OneDrive\Documentos\GitHub\Repo-SistemaBanco\ClasesBanco\bin\Debug\net8.0\ClasesBanco.deps.json
+C:\Users\tomas\OneDrive\Documentos\GitHub\Repo-SistemaBanco\ClasesBanco\bin\Debug\net8.0\ClasesBanco.dll
+C:\Users\tomas\OneDrive\Documentos\GitHub\Repo-SistemaBanco\ClasesBanco\bin\Debug\net8.0\ClasesBanco.pdb
+C:\Users\tomas\OneDrive\Documentos\GitHub\Repo-SistemaBanco\ClasesBanco\obj\Debug\net8.0\ClasesBanco.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\tomas\OneDrive\Documentos\GitHub\Repo-SistemaBanco\ClasesBanco\obj\Debug\net8.0\ClasesBanco.AssemblyInfoInputs.cache
+C:\Users\tomas\OneDrive\Documentos\GitHub\Repo-SistemaBanco\ClasesBanco\obj\Debug\net8.0\ClasesBanco.AssemblyInfo.cs
+C:\Users\tomas\OneDrive\Documentos\GitHub\Repo-SistemaBanco\ClasesBanco\obj\Debug\net8.0\ClasesBanco.csproj.CoreCompileInputs.cache
+C:\Users\tomas\OneDrive\Documentos\GitHub\Repo-SistemaBanco\ClasesBanco\obj\Debug\net8.0\ClasesBanco.sourcelink.json
+C:\Users\tomas\OneDrive\Documentos\GitHub\Repo-SistemaBanco\ClasesBanco\obj\Debug\net8.0\ClasesBanco.dll
+C:\Users\tomas\OneDrive\Documentos\GitHub\Repo-SistemaBanco\ClasesBanco\obj\Debug\net8.0\refint\ClasesBanco.dll
+C:\Users\tomas\OneDrive\Documentos\GitHub\Repo-SistemaBanco\ClasesBanco\obj\Debug\net8.0\ClasesBanco.pdb
+C:\Users\tomas\OneDrive\Documentos\GitHub\Repo-SistemaBanco\ClasesBanco\obj\Debug\net8.0\ref\ClasesBanco.dll

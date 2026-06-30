@@ -8,18 +8,21 @@ namespace ClasesBanco
 {
     public class CuentaEstandar : CuentaMaster
     {
-        public int Tcuenta = 1; // Tipo de cuenta: 1 para estándar
+        public int Tcuenta = 1; 
 
         public CuentaEstandar(int nr_cuenta, string nombre, double saldo_cuenta) : base(nr_cuenta, nombre, saldo_cuenta)
         {
            this.Tcuenta = 1; 
         }
 
-        public void Retirar(double cantidad)
+        public override void Retirar(double cantidad)
         {
-            if (cantidad <= 50000)
+            double comision = cantidad * 0.05;
+                
+            if (cantidad <= Saldo_Cuenta)
             {
                 Saldo_Cuenta -= cantidad;
+                Saldo_Cuenta -= comision;
                 Console.WriteLine($"Se han retirado {cantidad} de la cuenta. Nuevo saldo: {Saldo_Cuenta}");
             }
             else

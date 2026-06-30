@@ -14,7 +14,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("ClasesBanco")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+2b5a8e349fc0d4f2f47e5f14fb7e44406a27808e")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+7adb20fd3f0230315526c1a61c1e0bebcf0ea0c0")]
 [assembly: System.Reflection.AssemblyProductAttribute("ClasesBanco")]
 [assembly: System.Reflection.AssemblyTitleAttribute("ClasesBanco")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]

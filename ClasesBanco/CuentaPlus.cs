@@ -14,11 +14,13 @@ namespace ClasesBanco
         {
             this.Tcuenta = 2;
         }
-        public void Retirar(double cantidad)
+        public override void Retirar(double cantidad)
         {
+            double comision = cantidad * 0.05;
             if (cantidad <= Saldo_Cuenta)
             {
                 cantidad -= Saldo_Cuenta;
+                comision -= Saldo_Cuenta;
                 Console.WriteLine($"Se retiro la cantidad de {cantidad},el nuevo saldo es de {Saldo_Cuenta}");
             }
             else
@@ -26,5 +28,6 @@ namespace ClasesBanco
                 Console.WriteLine("El importe que quiere retirar exede su saldo.");
             }
         }
+        
     }
 }
