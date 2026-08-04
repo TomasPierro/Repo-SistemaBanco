@@ -11,12 +11,12 @@
       "RelativeMoniker": "D:0:0:{0F5105D7-030C-4089-9E97-670AAA603317}|ClasesBanco\\ClasesBanco.csproj|solutionrelative:clasesbanco\\cuentaestandar.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{0F5105D7-030C-4089-9E97-670AAA603317}|ClasesBanco\\ClasesBanco.csproj|c:\\users\\tomas\\onedrive\\documentos\\github\\repo-sistemabanco\\clasesbanco\\cuentamaster.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{0F5105D7-030C-4089-9E97-670AAA603317}|ClasesBanco\\ClasesBanco.csproj|solutionrelative:clasesbanco\\cuentamaster.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
       "AbsoluteMoniker": "D:0:0:{0F5105D7-030C-4089-9E97-670AAA603317}|ClasesBanco\\ClasesBanco.csproj|c:\\users\\tomas\\onedrive\\documentos\\github\\repo-sistemabanco\\clasesbanco\\cuentaplus.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{0F5105D7-030C-4089-9E97-670AAA603317}|ClasesBanco\\ClasesBanco.csproj|solutionrelative:clasesbanco\\cuentaplus.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0F5105D7-030C-4089-9E97-670AAA603317}|ClasesBanco\\ClasesBanco.csproj|c:\\users\\tomas\\onedrive\\documentos\\github\\repo-sistemabanco\\clasesbanco\\cuentamaster.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0F5105D7-030C-4089-9E97-670AAA603317}|ClasesBanco\\ClasesBanco.csproj|solutionrelative:clasesbanco\\cuentamaster.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     }
   ],
   "DocumentGroupContainers": [
@@ -36,20 +36,20 @@
               "RelativeDocumentMoniker": "MenuBanco\\Program.cs",
               "ToolTip": "C:\\Users\\tomas\\OneDrive\\Documentos\\GitHub\\Repo-SistemaBanco\\MenuBanco\\Program.cs",
               "RelativeToolTip": "MenuBanco\\Program.cs",
-              "ViewState": "AgIAAAUAAAAAAAAAAAAYwBkAAAAZAAAAAAAAAA==",
+              "ViewState": "AgIAACQAAAAAAAAAAAAAAEUAAAASAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
               "WhenOpened": "2026-06-23T20:44:16.21Z",
               "EditorCaption": ""
             },
             {
               "$type": "Document",
-              "DocumentIndex": 3,
+              "DocumentIndex": 2,
               "Title": "CuentaPlus.cs",
               "DocumentMoniker": "C:\\Users\\tomas\\OneDrive\\Documentos\\GitHub\\Repo-SistemaBanco\\ClasesBanco\\CuentaPlus.cs",
               "RelativeDocumentMoniker": "ClasesBanco\\CuentaPlus.cs",
               "ToolTip": "C:\\Users\\tomas\\OneDrive\\Documentos\\GitHub\\Repo-SistemaBanco\\ClasesBanco\\CuentaPlus.cs",
               "RelativeToolTip": "ClasesBanco\\CuentaPlus.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAB4AAAAIAAAAAAAAAA==",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
               "WhenOpened": "2026-06-23T20:20:10.607Z",
               "EditorCaption": ""
@@ -62,20 +62,20 @@
               "RelativeDocumentMoniker": "ClasesBanco\\CuentaEstandar.cs",
               "ToolTip": "C:\\Users\\tomas\\OneDrive\\Documentos\\GitHub\\Repo-SistemaBanco\\ClasesBanco\\CuentaEstandar.cs",
               "RelativeToolTip": "ClasesBanco\\CuentaEstandar.cs",
-              "ViewState": "AgIAAAMAAAAAAAAAAAAAABMAAAAuAAAAAAAAAA==",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAAABgAAAApAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
               "WhenOpened": "2026-06-23T20:14:02.311Z",
               "EditorCaption": ""
             },
             {
               "$type": "Document",
-              "DocumentIndex": 2,
+              "DocumentIndex": 3,
               "Title": "CuentaMaster.cs",
               "DocumentMoniker": "C:\\Users\\tomas\\OneDrive\\Documentos\\GitHub\\Repo-SistemaBanco\\ClasesBanco\\CuentaMaster.cs",
               "RelativeDocumentMoniker": "ClasesBanco\\CuentaMaster.cs",
               "ToolTip": "C:\\Users\\tomas\\OneDrive\\Documentos\\GitHub\\Repo-SistemaBanco\\ClasesBanco\\CuentaMaster.cs",
               "RelativeToolTip": "ClasesBanco\\CuentaMaster.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA4AAAAHAAAAAAAAAA==",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABIAAAABAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
               "WhenOpened": "2026-06-23T20:04:54.88Z",
               "EditorCaption": ""

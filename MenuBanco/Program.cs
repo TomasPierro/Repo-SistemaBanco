@@ -44,26 +44,27 @@ while (opcion != 5)
             {
                 Console.WriteLine("ingrese nro cuenta:");
                 int Nro_C = int.Parse(Console.ReadLine());
-                CuentaMaster CuentaSelecionada = null;
+
                 foreach (var cuenta in ListaClientes)
                 {
                     if (cuenta.Nr_cuenta == Nro_C)
                     {
                         Console.WriteLine($"Cuenta encontrada: {cuenta.Nombre}, Saldo: {cuenta.Saldo_Cuenta}");
+                        
                     }
                     else 
                     {
                         Console.WriteLine("Cuenta no encontrada.");
                     }
                 }
-                Console.WriteLine("ingres el tipo de operacion que desea realizar (1: Retirar, 2: Depositar):");
+                Console.WriteLine("ingrese el tipo de operacion que desea realizar (1: Retirar, 2: Depositar):");
                 int Toperacion = int.Parse(Console.ReadLine());
                 if (Toperacion == 1)
                 { 
                     Console.WriteLine("Ingrese la cantidad a retirar:");
                     double cantidad = double.Parse(Console.ReadLine());
-                    CuentaSelecionada.retirar(cantidad);
-                   
+                    object Tcuenta = 1 ? cuenta.Retirar(cantidad) : cuenta.Retirar(cantidad);
+
                 }
 
             }
