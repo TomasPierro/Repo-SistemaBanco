@@ -7,12 +7,12 @@
       "RelativeMoniker": "D:0:0:{F58091F2-C5CC-4C5C-B17B-5871CE9C2620}|MenuBanco\\MenuBanco.csproj|solutionrelative:menubanco\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{0F5105D7-030C-4089-9E97-670AAA603317}|ClasesBanco\\ClasesBanco.csproj|c:\\users\\tomas\\onedrive\\documentos\\github\\repo-sistemabanco\\clasesbanco\\cuentaestandar.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{0F5105D7-030C-4089-9E97-670AAA603317}|ClasesBanco\\ClasesBanco.csproj|solutionrelative:clasesbanco\\cuentaestandar.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
       "AbsoluteMoniker": "D:0:0:{0F5105D7-030C-4089-9E97-670AAA603317}|ClasesBanco\\ClasesBanco.csproj|c:\\users\\tomas\\onedrive\\documentos\\github\\repo-sistemabanco\\clasesbanco\\cuentaplus.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{0F5105D7-030C-4089-9E97-670AAA603317}|ClasesBanco\\ClasesBanco.csproj|solutionrelative:clasesbanco\\cuentaplus.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0F5105D7-030C-4089-9E97-670AAA603317}|ClasesBanco\\ClasesBanco.csproj|c:\\users\\tomas\\onedrive\\documentos\\github\\repo-sistemabanco\\clasesbanco\\cuentaestandar.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0F5105D7-030C-4089-9E97-670AAA603317}|ClasesBanco\\ClasesBanco.csproj|solutionrelative:clasesbanco\\cuentaestandar.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
       "AbsoluteMoniker": "D:0:0:{0F5105D7-030C-4089-9E97-670AAA603317}|ClasesBanco\\ClasesBanco.csproj|c:\\users\\tomas\\onedrive\\documentos\\github\\repo-sistemabanco\\clasesbanco\\cuentamaster.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
@@ -36,27 +36,27 @@
               "RelativeDocumentMoniker": "MenuBanco\\Program.cs",
               "ToolTip": "C:\\Users\\tomas\\OneDrive\\Documentos\\GitHub\\Repo-SistemaBanco\\MenuBanco\\Program.cs",
               "RelativeToolTip": "MenuBanco\\Program.cs",
-              "ViewState": "AgIAACQAAAAAAAAAAAAAAEUAAAASAAAAAAAAAA==",
+              "ViewState": "AgIAACgAAAAAAAAAAAAAADoAAAARAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
               "WhenOpened": "2026-06-23T20:44:16.21Z",
               "EditorCaption": ""
             },
             {
               "$type": "Document",
-              "DocumentIndex": 2,
+              "DocumentIndex": 1,
               "Title": "CuentaPlus.cs",
               "DocumentMoniker": "C:\\Users\\tomas\\OneDrive\\Documentos\\GitHub\\Repo-SistemaBanco\\ClasesBanco\\CuentaPlus.cs",
               "RelativeDocumentMoniker": "ClasesBanco\\CuentaPlus.cs",
               "ToolTip": "C:\\Users\\tomas\\OneDrive\\Documentos\\GitHub\\Repo-SistemaBanco\\ClasesBanco\\CuentaPlus.cs",
               "RelativeToolTip": "ClasesBanco\\CuentaPlus.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAAAAAAAAAAAAA==",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAAAAYAAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
               "WhenOpened": "2026-06-23T20:20:10.607Z",
               "EditorCaption": ""
             },
             {
               "$type": "Document",
-              "DocumentIndex": 1,
+              "DocumentIndex": 2,
               "Title": "CuentaEstandar.cs",
               "DocumentMoniker": "C:\\Users\\tomas\\OneDrive\\Documentos\\GitHub\\Repo-SistemaBanco\\ClasesBanco\\CuentaEstandar.cs",
               "RelativeDocumentMoniker": "ClasesBanco\\CuentaEstandar.cs",
@@ -75,7 +75,7 @@
               "RelativeDocumentMoniker": "ClasesBanco\\CuentaMaster.cs",
               "ToolTip": "C:\\Users\\tomas\\OneDrive\\Documentos\\GitHub\\Repo-SistemaBanco\\ClasesBanco\\CuentaMaster.cs",
               "RelativeToolTip": "ClasesBanco\\CuentaMaster.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAABIAAAABAAAAAAAAAA==",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABEAAAAFAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
               "WhenOpened": "2026-06-23T20:04:54.88Z",
               "EditorCaption": ""

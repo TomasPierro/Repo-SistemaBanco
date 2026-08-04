@@ -63,7 +63,7 @@ while (opcion != 5)
                 { 
                     Console.WriteLine("Ingrese la cantidad a retirar:");
                     double cantidad = double.Parse(Console.ReadLine());
-                    object Tcuenta = 1 ? cuenta.Retirar(cantidad) : cuenta.Retirar(cantidad);
+                    
 
                 }
 
